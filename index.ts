@@ -1,3 +1,15 @@
 console.log("hello world");
 
 console.log("切换到issue1")
+
+export type turtle = {
+        name:string,
+        age:number,
+        gender:string
+}
+
+const black:turtle = {
+        name:"阿黑",
+        age:3,
+        gender:"female"
+}
