@@ -18,3 +18,5 @@ console.log("主分支修改代码")
 console.log("怎么这么多bug")
 
 console.log("又一个")
+
+console.log("fuck gitlens")
